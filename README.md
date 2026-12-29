@@ -14,7 +14,7 @@ VRChat / VRM アバター制作向けの、メッシュ最適化オールイン�
 
 ## 対応バージョン
 
-Blender 4.2 以降。Linux版 Blender 4.2.0・4.3.2・5.2.0と、Windows版 Blender 5.2.0で自動テストを実施しています。レガシー形式(`bl_info`)のアドオンとして配布しています。検証範囲と修正内容は[リリース前の作業報告](docs/reviews/2026-10-13-release-safety-fixes.md)を参照してください。
+Blender 4.2 以降。Linux版 Blender 4.2.0・4.3.2・5.2.0と、Windows版 Blender 5.2.0・5.3.1で自動テストを実施しています。レガシー形式(`bl_info`)のアドオンとして配布しています。検証範囲と修正内容は[リリース前の作業報告](docs/reviews/2026-10-13-release-safety-fixes.md)を参照してください。
 
 ## インストール
 

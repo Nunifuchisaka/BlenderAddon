@@ -55,7 +55,7 @@ English: https://nunifuchisaka.github.io/nuniavatartoolkit/en/
 
 ■ 動作環境
 ・Blender 4.2 以降
-・動作確認：Windows版 Blender 5.2、Linux版 Blender 4.2 / 4.3 / 5.2（自動テスト）
+・動作確認：Windows版 Blender 5.2 / 5.3、Linux版 Blender 4.2 / 4.3 / 5.2（自動テスト）
 ・macOSでの動作は確認していません。
 
 ■ ライセンス

@@ -36,4 +36,4 @@
 
 ### 動作確認
 
-Linux版 Blender 4.2.0・4.3.2・5.2.0 と Windows版 Blender 5.2.0 で、Blender回帰テスト全11スクリプトと単体テスト28件の成功を確認しています。修正方針・再現条件・検証範囲は[作業報告](docs/reviews/2026-10-13-release-safety-fixes.md)を参照してください。
+Linux版 Blender 4.2.0・4.3.2・5.2.0 と Windows版 Blender 5.2.0・5.3.1 で、Blender回帰テスト全11スクリプトと単体テスト28件の成功を確認しています。修正方針・再現条件・検証範囲は[作業報告](docs/reviews/2026-10-13-release-safety-fixes.md)を参照してください。

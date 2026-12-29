@@ -15,7 +15,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
   - `blender_bone_follow_smoke.py`（同 `... smoke test passed`）
   - `blender_review_fixes_smoke.py`（同 `BLENDER_REVIEW_FIXES_SMOKE_OK`）
   - `blender_review_rest_smoke.py`（同 `BLENDER_REVIEW_REST_SMOKE_OK`）
-- **リリース安全性の回帰テスト**: 同じコマンドで `blender_core_release_safety.py`、`blender_hidden_release_safety.py`、`blender_cleanup_release_safety.py`、`blender_cloth_release_safety.py`、`blender_bone_release_safety.py`、`blender_texture_diagnostics_release_safety.py`、`blender_release_lifecycle_smoke.py` の7本を実行する。4.2.0・4.3.2・5.2.0のLinux版で確認済み。最後のテストは一時ディレクトリを使いZIP導入・更新・登録解除を検証する。
+- **リリース安全性の回帰テスト**: 同じコマンドで `blender_core_release_safety.py`、`blender_hidden_release_safety.py`、`blender_cleanup_release_safety.py`、`blender_cloth_release_safety.py`、`blender_bone_release_safety.py`、`blender_texture_diagnostics_release_safety.py`、`blender_release_lifecycle_smoke.py` の7本を実行する。4.2.0・4.3.2・5.2.0のLinux版と、5.2.0・5.3.1のWindows版で確認済み。最後のテストは一時ディレクトリを使いZIP導入・更新・登録解除を検証する。
 - lint は無い。UIの見た目などテストで確かめられない部分は、Blender実機でアドオンを再読み込み（無効化→有効化、または再起動）して確認する（`bpy` はエディタ外で import 不可）。
 - `bl_info["version"]` と `CHANGELOG.md` は機能追加時に手動で揃える。
 
